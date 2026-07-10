@@ -1,0 +1,8 @@
+font-family = JetBrains Mono 
+font-size = 12
+window-height=510
+window-width=1640
+theme = Catppuccin Mocha
+fullscreen = true
+maximize = true
+window-decoration = none
